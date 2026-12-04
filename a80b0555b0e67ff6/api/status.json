@@ -1,24 +1,40 @@
 {
-  "updated_at": "2026-12-04T08:05:59+00:00",
+  "updated_at": "2026-12-04T12:05:58+00:00",
   "mode": "LIVE (실거래)",
   "started_at": "2026-11-22T09:51:13+00:00",
-  "last_processed_candle": "2026-12-04 04:00:00+00:00",
+  "last_processed_candle": "2026-12-04 08:00:00+00:00",
   "killed": false,
   "capital": {
     "starting_usd": 1007.57,
-    "current_usd": 1007.57,
-    "usdt": 1007.5682,
-    "btc": 0.0,
-    "btc_value_usd": 0.0,
-    "pnl_usd": 0.0,
-    "pnl_pct": 0.0,
-    "mdd_pct": 0,
+    "current_usd": 1007.25,
+    "usdt": 21.0887,
+    "btc": 0.01926072,
+    "btc_value_usd": 986.16,
+    "pnl_usd": -0.32,
+    "pnl_pct": -0.03,
+    "mdd_pct": 0.19,
     "starting_krw": 1340066,
-    "current_krw": 1340068,
-    "pnl_krw": 2
+    "current_krw": 1339642,
+    "pnl_krw": -423
   },
-  "positions": [],
+  "positions": [
+    {
+      "pattern": "fng_extreme",
+      "side": "long",
+      "entry_date": "2026-12-04T12:00:55+00:00",
+      "entry": 51165.95,
+      "qty": 0.01928,
+      "margin": 986.479516,
+      "sl": 47378.476349114135,
+      "tp": 58740.89730177172,
+      "candles": 0,
+      "orderId": "69615267541",
+      "fee_usdt": 0,
+      "_peak": 51165.95,
+      "_regime_break_count": 0
+    }
+  ],
   "trade_count": 0,
   "win_rate_pct": 0,
-  "last_price_usd": 50598.93
+  "last_price_usd": 51200.83
 }
