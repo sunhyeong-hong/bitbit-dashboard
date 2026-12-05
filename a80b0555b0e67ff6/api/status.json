@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-05T16:05:45+00:00",
+  "updated_at": "2026-12-05T20:05:50+00:00",
   "mode": "LIVE (실거래)",
   "started_at": "2026-11-22T09:51:13+00:00",
-  "last_processed_candle": "2026-12-05 12:00:00+00:00",
+  "last_processed_candle": "2026-12-05 16:00:00+00:00",
   "killed": false,
   "capital": {
     "starting_usd": 1007.57,
-    "current_usd": 879.06,
-    "usdt": 19.4415,
-    "btc": 0.02036034,
-    "btc_value_usd": 859.61,
-    "pnl_usd": -128.51,
-    "pnl_pct": -12.75,
+    "current_usd": 902.13,
+    "usdt": 1.2849,
+    "btc": 0.02077992,
+    "btc_value_usd": 900.87,
+    "pnl_usd": -105.44,
+    "pnl_pct": -10.46,
     "mdd_pct": 17.0,
     "starting_krw": 1340066,
-    "current_krw": 1169150,
-    "pnl_krw": -170916
+    "current_krw": 1199833,
+    "pnl_krw": -140233
   },
   "positions": [
     {
@@ -27,7 +27,7 @@
       "margin": 913.004639,
       "sl": 40210.6690862464,
       "tp": 53975.8118275072,
-      "candles": 2,
+      "candles": 3,
       "orderId": "69711970320",
       "fee_usdt": 0,
       "entry_signal": {
@@ -43,10 +43,36 @@
       },
       "_peak": 44799.05,
       "_regime_break_count": 0
+    },
+    {
+      "pattern": "fng_extreme",
+      "side": "long",
+      "entry_date": "2026-12-05T20:00:14+00:00",
+      "entry": 43230.0,
+      "qty": 0.00042,
+      "margin": 18.1566,
+      "sl": 38299.48442145786,
+      "tp": 53091.031157084275,
+      "candles": 0,
+      "orderId": "69773422294",
+      "fee_usdt": 0,
+      "entry_signal": {
+        "candle_at": "2026-12-05T16:00:00+00:00",
+        "close": 43205.8,
+        "ema200": 63773.64883060114,
+        "fng": 9.0,
+        "funding_rate": 1.172e-05,
+        "is_bullish": true,
+        "fng_limit": 10,
+        "ema_ratio_limit": 0.85,
+        "funding_limit": 0.0005
+      },
+      "_peak": 43230.0,
+      "_regime_break_count": 0
     }
   ],
-  "open_trade_count": 1,
+  "open_trade_count": 2,
   "trade_count": 1,
   "win_rate_pct": 0.0,
-  "last_price_usd": 42220.0
+  "last_price_usd": 43352.8
 }
