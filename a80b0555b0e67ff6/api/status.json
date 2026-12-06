@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-06T13:34:00+00:00",
+  "updated_at": "2026-12-06T14:35:06+00:00",
   "mode": "LIVE (실거래)",
   "started_at": "2026-11-22T09:51:13+00:00",
   "last_processed_candle": "2026-12-06 08:00:00+00:00",
   "killed": false,
   "capital": {
     "starting_usd": 1007.57,
-    "current_usd": 971.6,
+    "current_usd": 963.68,
     "usdt": 1.2849,
     "btc": 0.02077992,
-    "btc_value_usd": 970.32,
-    "pnl_usd": -35.97,
-    "pnl_pct": -3.57,
+    "btc_value_usd": 962.39,
+    "pnl_usd": -43.89,
+    "pnl_pct": -4.36,
     "mdd_pct": 17.0,
     "starting_krw": 1340066,
-    "current_krw": 1292228,
-    "pnl_krw": -47838
+    "current_krw": 1281694,
+    "pnl_krw": -58371
   },
   "positions": [
     {
@@ -74,5 +74,5 @@
   "open_trade_count": 2,
   "trade_count": 1,
   "win_rate_pct": 0.0,
-  "last_price_usd": 46694.98
+  "last_price_usd": 46313.52
 }
