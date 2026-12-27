@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-26T20:05:45+00:00",
+  "updated_at": "2026-12-27T00:05:23+00:00",
   "mode": "LIVE (실거래)",
   "started_at": "2026-11-22T09:51:13+00:00",
-  "last_processed_candle": "2026-12-26 16:00:00+00:00",
+  "last_processed_candle": "2026-12-26 20:00:00+00:00",
   "killed": false,
   "capital": {
     "starting_usd": 1007.57,
-    "current_usd": 1027.87,
+    "current_usd": 1024.92,
     "usdt": 0.0,
     "btc": 0.02077992,
-    "btc_value_usd": 1027.87,
-    "pnl_usd": 20.3,
-    "pnl_pct": 2.01,
+    "btc_value_usd": 1024.92,
+    "pnl_usd": 17.35,
+    "pnl_pct": 1.72,
     "mdd_pct": 80.37,
     "starting_krw": 1340066,
-    "current_krw": 1367067,
-    "pnl_krw": 27001
+    "current_krw": 1363144,
+    "pnl_krw": 23078
   },
   "positions": [
     {
@@ -27,7 +27,7 @@
       "margin": 913.004639,
       "sl": 40210.6690862464,
       "tp": null,
-      "candles": 129,
+      "candles": 130,
       "orderId": "69711970320",
       "fee_usdt": 0,
       "entry_signal": {
@@ -44,7 +44,7 @@
       "_peak": 44799.05,
       "_regime_break_count": 0,
       "_last_fng": 15.0,
-      "_last_bar": "2026-12-26 16:00:00+00:00"
+      "_last_bar": "2026-12-26 20:00:00+00:00"
     },
     {
       "pattern": "fng_extreme",
@@ -55,7 +55,7 @@
       "margin": 18.1566,
       "sl": 38299.48442145786,
       "tp": null,
-      "candles": 126,
+      "candles": 127,
       "orderId": "69773422294",
       "fee_usdt": 0,
       "entry_signal": {
@@ -72,11 +72,11 @@
       "_peak": 43230.0,
       "_regime_break_count": 0,
       "_last_fng": 15.0,
-      "_last_bar": "2026-12-26 16:00:00+00:00"
+      "_last_bar": "2026-12-26 20:00:00+00:00"
     }
   ],
   "open_trade_count": 2,
   "trade_count": 1,
   "win_rate_pct": 0.0,
-  "last_price_usd": 49464.36
+  "last_price_usd": 49322.84
 }
